@@ -9,5 +9,11 @@ public class Demo {
         WebDriver wd = new ChromeDriver();
         //To navigate to the provided URL
         wd.get("https://www.google.com");
+        String pageTitle = wd.getTitle();
+        System.out.println(pageTitle);
+        String pageSource = wd.getPageSource();
+        System.out.println(pageSource);
+        String currentURL = wd.getCurrentUrl();
+        System.out.println(currentURL);
     }
 }
