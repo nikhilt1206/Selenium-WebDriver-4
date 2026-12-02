@@ -11,7 +11,7 @@ public class PhoenixLoginAutomation {
         WebDriver wd = new ChromeDriver();
         //navigate to provided URL
         wd.get("http://phoenix.techwithjatin.com/sign-in");
-        Thread.sleep(5000);//to avoid the synchronization issue temporarily (5 secs)
+        Thread.sleep(5000);//to avoid the synchronization issue temporarily (5 secs) - HARD WAIT
         //We are explicitly forcing Java to slow down - should not be done using Thread.sleep()
 
         //Remove pre-filled text from username and password textbox field
